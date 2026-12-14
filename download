@@ -1,0 +1,24 @@
+# Datos originales de ESIOS (no se redistribuyen)
+*.zip
+datos_originales/catalogo_eventos_2024_2025_completo.csv
+ESIOS_2024_2025/
+datos/
+datos_extraidos_00/
+
+# Resultados y figuras generados por los scripts
+resultados_*/
+figuras_*/
+*.rds
+/catalogo_eventos_2024_2025_v3.csv
+/panel_horario_peninsular_2024_2025.csv
+
+# Credenciales y archivos de sesión de R
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
